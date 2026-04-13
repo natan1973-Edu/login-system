@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de Login</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h1>Sistema de Login</h1>
+        <p class="subtitle">Cadastro, login e sessao com Node.js + SQLite</p>
+
+        <div id="message" class="message hidden"></div>
+
+        <div class="grid">
+          <form id="register-form" class="panel">
+            <h2>Cadastro</h2>
+            <label for="register-name">Nome</label>
+            <input id="register-name" name="name" type="text" placeholder="Seu nome" required />
+
+            <label for="register-email">Email</label>
+            <input id="register-email" name="email" type="email" placeholder="voce@email.com" required />
+
+            <label for="register-password">Senha</label>
+            <input id="register-password" name="password" type="password" placeholder="Minimo 6 caracteres" required />
+
+            <button type="submit">Cadastrar</button>
+          </form>
+
+          <form id="login-form" class="panel">
+            <h2>Login</h2>
+            <label for="login-email">Email</label>
+            <input id="login-email" name="email" type="email" placeholder="voce@email.com" required />
+
+            <label for="login-password">Senha</label>
+            <input id="login-password" name="password" type="password" placeholder="Sua senha" required />
+
+            <button type="submit">Entrar</button>
+          </form>
+        </div>
+
+        <section id="session-panel" class="session hidden">
+          <h2>Usuario autenticado</h2>
+          <p><strong>ID:</strong> <span id="user-id">-</span></p>
+          <p><strong>Nome:</strong> <span id="user-name">-</span></p>
+          <p><strong>Email:</strong> <span id="user-email">-</span></p>
+          <button id="logout-btn" class="danger" type="button">Sair</button>
+        </section>
+      </section>
+    </main>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
